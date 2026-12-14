@@ -23,3 +23,6 @@ Thumbs.db
 build/
 dist/
 *.zip
+
+# Local Wi-Fi credentials
+firmware/include/debug_motion_config.local.hpp

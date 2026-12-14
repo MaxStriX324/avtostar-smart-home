@@ -1,3 +1,4 @@
+#if !defined(AVTOSTAR_ROLE) || AVTOSTAR_ROLE != 4
 #include <Arduino.h>
 #include "protocol.hpp"
 
@@ -51,3 +52,5 @@ void setup() {
 void loop() {
     delay(1000);
 }
+
+#endif
